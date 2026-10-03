@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCMS Video Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="college logo.png">
+
+
+  <style>
+       .video-gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    .video-box {
+      width: 100%;
+      aspect-ratio: 16 / 9; /* keeps videos same shape */
+      overflow: hidden;
+    }
+
+    .video-box video,
+    .video-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: none;
+    }
+
+    /* For screens wider than 768px - show 2 per row */
+    @media (min-width: 768px) {
+      .video-gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+ 
+  </header>
+  <!-- navbar -->
+   <section>
+  <nav>
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="college logo.png" alt="GCMS Logo" class="logo-icon" />
+        𝐆𝐂𝐌𝐒
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academic.html">Academic</a>
+        <a href="course.html">Course Contents</a>
+            <a href="faculty.html">Faculty</a>
+
+        <div class="dropdown">
+          <a href="#">Gallery ▾</a>
+          <div class="dropdown-content">
+            <a href="imggallery.html">Image Gallery</a>
+            <a href="videogallery.html">Video Gallery</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#">More ▾</a>
+          <div class="dropdown-content">
+            <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+            <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="menu-icon" id="menuIcon">☰</div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academic.html">Academic</a>
+      <a href="notes/index.php">Course Contents</a>
+    <a href="faculty.html">Faculty</a>
+
+
+      <!-- Mobile Dropdown 1 -->
+      <div class="mobile-dropdown-wrapper">
+  <div class="mobile-dropdown-btn">Gallery ▾</div>
+  <div class="mobile-dropdown-content">
+    <a href="imggallery.html">Image Gallery</a>
+    <a href="videogallery.html">Video Gallery</a>
+  </div>
+</div>
+
+
+      <!-- Mobile Dropdown 2 -->
+      <div class="mobile-dropdown-wrapper">
+  <div class="mobile-dropdown-btn">More ▾</div>
+  <div class="mobile-dropdown-content">
+    <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+    <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+  </div>
+</div>
+
+      <a href="notes/contact.php">Contact Us</a>
+    </div>
+  </nav>
+
+</section>
+<!-- scrolling -->
+  <div class="scroll-strip">
+
+
+    <div class="scroll-text">
+      GCMS : DIKHAN launches its official website to enhance information and
+      services for the students.
+    </div>
+  </div>
+  <!-- videos -->
+
+  <h1 style="text-align: center; margin: 30px; font-size: 40px; color: darkred;">Video Gallery</h1>
+
+  <div class="video-gallery">
+    <div class="video-box"> 
+      <video src="Videos/1.mp4" allowfullscreen controls></video>
+    </div>
+    <div class="video-box">
+   <video src="Videos/2.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/3.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/4.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/5.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/13.mp4" allowfullscreen controls></video>
+
+    </div>
+    <div class="video-box">
+   <video src="Videos/7.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/11.mp4" allowfullscreen controls></video>
+
+    </div>
+    <div class="video-box">
+   <video src="Videos/9.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/10.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/11.mp4" allowfullscreen controls></video>
+      </div>
+    <div class="video-box">
+   <video src="Videos/12.mp4" allowfullscreen controls></video>
+      </div>
+    <!-- Add more videos like this and it will adjust automatically -->
+  </div>
+
+
+<!-- footer -->
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

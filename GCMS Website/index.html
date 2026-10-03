@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="GCMS Dera Ismail Khan is a leading government college committed to quality education, professional development, and a brighter future for students in science, arts, and commerce streams. Explore our courses, faculty, and campus life.">
+  <meta name="keywords"
+    content="GCMS Dera Ismail Khan, GCMS College, Dikhan College, Government College DIKhan, GCMS Admissions, GCMS Courses,explore admission, Science College DIKhan, Arts and Commerce College, DIKhan Education, Best College in DIKhan">
+  <title>GCMS DIKHAN</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="icon" type="image/png" href="college logo.png">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" style="text-decoration: none;">
+      <div class="logo-container">
+        <img src="college logo.png" alt="College Logo" />
+        <div class="logo-text">
+          <div class="main-name">𝐆𝐂𝐌𝐒</div>
+          <div class="sub-name">DIKHAN</div>
+        </div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academic.html">Academic</a>
+      <a href="course.html">Course Contents</a>
+      <a href="faculty.html">Faculty</a>
+
+
+      <!-- Dropdown for Gallery -->
+      <div class="dropdown">
+        <a href="#" onclick="toggleDropdown(event, 'galleryDropdown')">Gallery ▼</a>
+        <div class="dropdown-content" id="galleryDropdown">
+          <a href="imggallery.html">Image Gallery</a>
+          <a href="videogallery.html">Video Gallery</a>
+        </div>
+      </div>
+
+      <a href="contact.html">Contact Us</a>
+
+      <!-- Dropdown for More -->
+      <div class="dropdown">
+        <a href="#" onclick="toggleDropdown(event, 'moreDropdown')">More ▼</a>
+        <div class="dropdown-content" id="moreDropdown">
+          <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+          <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Icon for Mobile -->
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- Full Screen Menu for Mobile -->
+  <div class="fullscreen-menu" id="fullscreenMenu">
+    <div class="close-btn" onclick="toggleMenu()">✕</div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academic.html">Academic</a>
+    <a href="notes/index.php">Course Contents</a>
+    <a href="faculty.html">Faculty</a>
+
+
+    <div class="dropdown">
+      <a href="#" onclick="toggleDropdown(event, 'galleryDropdownMobile')">Gallery ▼</a>
+      <div class="dropdown-content" id="galleryDropdownMobile">
+        <a href="imggallery.html">Image Gallery</a>
+        <a href="videogallery.html">Video Gallery</a>
+      </div>
+    </div>
+
+    <a href="notes/contact.php">Contact Us</a>
+
+    <div class="dropdown">
+      <a href="#" onclick="toggleDropdown(event, 'moreDropdownMobile')">More ▼</a>
+      <div class="dropdown-content" id="moreDropdownMobile">
+        <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+        <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOVING STRIP - NOW BELOW NAVBAR -->
+  <div class="moving-strip">
+    <div class="label">📢 News:</div>
+    <div class="moving-text">
+      GCMS DIKHAN launches its official website to enhance information and services for students.
+    </div>
+  </div>
+
+  <!-- HERO SLIDER SECTION -->
+  <section class="hero-slider">
+    <!-- Slider Images Container -->
+    <div class="slider-container">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img src="Images/o commerece.png" alt="GCMS Campus">
+        <div class="overlay2"></div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="Images/12.jpg" alt="GCMS Library">
+        <div class="overlay2"></div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="Images/18.jpg" alt="GCMS Classroom">
+        <div class="overlay2"></div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="slide">
+        <img src="Images/17.jpg" alt="GCMS Laboratory">
+        <div class="overlay2"></div>
+      </div>
+      <!-- Slide 5 -->
+      <div class="slide">
+        <img src="Images/2.jpg" alt="GCMS Students">
+        <div class="overlay2"></div>
+      </div>
+      <!-- ADD MORE IMAGES HERE BY COPYING THE ABOVE DIV -->
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="slider-arrow prev-arrow">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="slider-arrow next-arrow">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <!-- Dots Indicator -->
+    <div class="slider-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+      <span class="dot" data-slide="3"></span>
+      <span class="dot" data-slide="4"></span>
+    </div>
+
+    <!-- Hero Content (Same as before) -->
+    <div class="hero-content">
+      <h1 class="hero-text">Welcome to Government College of Management and Sciences No.1 DIKhan</h1>
+      <p class="hero-subtext" style="text-align: center;">Join us on a journey of learning, leadership, and limitless
+        possibilities.</p>
+      <a href="about.html">
+        <button class="Explore">Explore</button>
+      </a>
+    </div>
+  </section>
+
+  <!-- next stage -->
+
+  <section class="record">
+    <!-- Container for 3 boxes -->
+    <div class="container3">
+
+      <!-- Box 1 -->
+      <div class="bx">
+        <img src="student png.jpg" alt="Students" class="icon">
+        <small class="small-text">Students</small>
+        <div class="std"><span class="imp-num">2000</span></div>
+        <p style="text-align: center;">Empowering future leaders through quality education.</p>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="bx">
+        <img src="books png.png" alt="Books" class="icon">
+        <small class="small-text">Books</small>
+        <div class="std1"><span class="imp-num">1500</span></div>
+        <p style="text-align: center;">A vast library to support research and learning.</p>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="bx">
+        <img src="admisson png.png" alt="Admission" class="icon">
+        <small class="small-text">Admission</small>
+        <div class="std2"><span class="imp-num">100</span></div>
+        <p style="text-align: center;">Seats open for passionate and driven learners.</p>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- next stage -->
+
+    <section class="Stars">
+      <div class="container4">
+        <h1 class="Shining">Shining Stars</h1>
+
+        <div class="grid-layout">
+          <div class="box">
+            <div class="box-content-wrapper">
+              <div class="box-front">
+                <img src="box1.jpeg" alt="Topper 1">
+              </div>
+              <div class="box-back">
+                <h1>M Asif Khan</h1>
+                <p>Secured 1st position in KPK with outstanding academic performance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="box-content-wrapper">
+              <div class="box-front">
+                <img src="Images/fareed sir.jpg" alt="Topper 2">
+              </div>
+              <div class="box-back">
+                <h1>Sana Fatima</h1>
+                <p>Achieved excellence in Science Olympiad, representing the college nationally.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="box-content-wrapper">
+              <div class="box-front">
+                <img src="Images/zakria sir.jpg" alt="Topper 3">
+              </div>
+              <div class="box-back">
+                <h1>Ali Rehman</h1>
+                <p>Best innovator award winner in inter-college tech competition.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- academic programe -->
+
+    <section>
+      <h1 class="Academic">Academic</h1>
+      <div class="tp-wrap">
+        <!-- ===== Section 1: For Matric-Pass Students (Cards 1–5) ===== -->
+        <section class="tp-section">
+          <h2 class="tp-heading tp-heading--decor">For Matric-Pass Students</h2>
+
+          <div class="tp-row">
+            <!-- (1) D.Com -->
+            <a href="academic.html#dcom" class="tp-card-link" title="Go to D.Com details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/D com.jpg" alt="D.Com">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Commerce basics, accounting, business math & more.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">D.Com</h3>
+                  <p class="tp-card-caption">Diploma of Commerce overview</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (2) DBA -->
+            <a href="academic.html#dba" class="tp-card-link" title="Go to DBA details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/DBA.jpg" alt="DBA">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Business admin fundamentals with practical skills.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">DBA</h3>
+                  <p class="tp-card-caption">Diploma in Business Administration</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (3) DIT -->
+            <a href="academic.html#dit" class="tp-card-link" title="Go to DIT details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/DIT.jpg" alt="DIT">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">IT essentials: hardware, software, networking.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">DIT</h3>
+                  <p class="tp-card-caption">Diploma in Information Technology</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (4) DIT2 -->
+            <a href="academic.html#dit2" class="tp-card-link" title="Go to DIT (Part 2) details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/DIT2.jpg" alt="DIT Part-2">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Advanced modules & practical projects.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">DIT (Part 2)</h3>
+                  <p class="tp-card-caption">Advanced diploma modules</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (5) ICS Science -->
+            <a href="academic.html#ics-science" class="tp-card-link" title="Go to ICS (Science) details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/ICS.jpg" alt="ICS Science">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Computer science with math & fundamentals.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">ICS (Science)</h3>
+                  <p class="tp-card-caption">Intermediate in Computer Science</p>
+                </div>
+              </article>
+            </a>
+          </div>
+        </section>
+
+        <!-- ===== Section 2: For FA, FSc, DAE & DCom Pass Students (Cards 6–8) ===== -->
+        <section class="tp-section">
+          <h2 class="tp-heading tp-heading--decor">For FA, FSc, DAE &amp; DCom Pass Students</h2>
+
+          <div class="tp-row">
+            <!-- (6) BBA -->
+            <a href="academic.html#bba" class="tp-card-link" title="Go to BBA details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/BBA.jpg" alt="BBA">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">4-year business leadership & management program.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">BBA</h3>
+                  <p class="tp-card-caption">Bachelor of Business Administration</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (7) BS Commerce -->
+            <a href="academic.html#bs-commerce" class="tp-card-link" title="Go to BS Commerce details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/BS com.jpg" alt="BS Commerce">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Accounting, finance, economics & analytics.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">BS Commerce</h3>
+                  <p class="tp-card-caption">Bachelor in Commerce</p>
+                </div>
+              </article>
+            </a>
+
+            <!-- (8) BS Computer -->
+            <a href="academic.html#bs-computer" class="tp-card-link" title="Go to BS Computer details">
+              <article class="tp-card">
+                <div class="tp-media">
+                  <img src="academic images/BSCS.jpg" alt="BS Computer">
+                  <div class="tp-overlay">
+                    <div class="tp-overlay-text">Programming, data structures, systems & AI.</div>
+                  </div>
+                </div>
+                <div class="tp-card-body">
+                  <h3 class="tp-card-title">BS Computer</h3>
+                  <p class="tp-card-caption">Bachelor in Computer Science</p>
+                </div>
+              </article>
+            </a>
+          </div>
+
+        </section>
+      </div>
+    </section>
+
+      <!-- gallery part -->
+      <section>
+        <div class="container6">
+          <h1>Gallery</h1>
+
+          <div class="Gallery">
+            <img src="Images/17.jpg" alt="Gallery Image 7">
+            <img src="Images/2.jpg" alt="Gallery Image 2">
+            <img src="Images/3.jpg" alt="Gallery Image 3">
+            <img src="Images/4.jpg" alt="Gallery Image 4">
+            <img src="Images/5.jpg" alt="Gallery Image 5">
+            <img src="Images/6.jpg" alt="Gallery Image 6">
+          </div>
+
+          <a href="imggallery.html" style="text-decoration: none;"> <button class="gallery-btn">More
+              Gallery</button></a>
+        </div>
+      </section>
+      <!-- our faculty -->
+
+      <div class="container7">
+        <h1>Faculty </h1>
+
+        <!-- Professor 1 -->
+        <div class="Professor">
+          <div class="img-container">
+            <img src="Images/principle.png" alt="Professor 1">
+            <div class="overlay">
+              <h3>Prof. Nazir Barki</h3>
+              <p>Principle -- Head of College</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professor 2 -->
+        <div class="Professor">
+          <div class="img-container">
+            <img src="Images/shahid mehsood sir.png" alt="Professor 2">
+            <div class="overlay">
+              <h3>Prof. Shahid Mehsood </h3>
+              <p>Assistant Professor Computer Science <br>Coordinator : ( Bs Computer Science )</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professor 3 -->
+        <div class="Professor">
+          <div class="img-container">
+            <img src="Images/fareed sir.jpg" alt="Professor 3">
+            <div class="overlay">
+              <h3>Prof. Sir Fareed</h3>
+              <p>Assistant Professor Computer Science <br> Coordinator : ( DIT Program )</p>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!-- Button -->
+        <a href="faculty.html" class="faculty-btn">More Faculty</a>
+
+      </div>
+
+      <!-- sports -->
+      <section>
+        <div class="container8">
+
+          <!-- Heading -->
+          <h1 class="game">Our Sports</h1>
+
+          <!-- Sport 1 -->
+          <div class="sport-box">
+            <img src="tabletennis.webp" alt="table Tennis">
+            <h3>Table Tennis</h3>
+            <p>Join the court and shoot some hoops with our college team.</p>
+          </div>
+
+          <!-- Sport 2 -->
+          <div class="sport-box">
+            <img src="cricket.jpeg" alt="Cricket">
+            <h3>Cricket</h3>
+            <p>Participate in inter-college tournaments and coaching sessions.</p>
+          </div>
+
+          <!-- Sport 3 -->
+          <div class="sport-box">
+            <img src="foot.webp" alt="Football">
+            <h3>Football</h3>
+            <p>We have 20 football best players and they are proud of our college.</p>
+          </div>
+
+          <!-- Sport 4 (New Box) -->
+          <div class="sport-box">
+            <img src="Images/bascketbal.webp" alt="Basketball">
+            <h3>Basketball</h3>
+            <p>Play with our college basketball team and join tournaments.</p>
+          </div>
+
+          <!-- Button -->
+          <a href="sport.html" class="sports" style="text-decoration: none;">More </a>
+
+        </div>
+      </section>
+
+
+      <!-- its the part of principle message -->
+
+      <section>
+        <div class="container9">
+          <div class="dabba">
+
+            <!-- Principal's Picture and Name -->
+            <div class="principle-pic">
+              <img src="Images/principle.png" alt="Photo of the Principal" />
+              <p class="principle-name">Prof. Nazir Barki</p>
+
+              <h3>Principal Message</h3>
+            </div>
+
+            <!-- Principal's Message -->
+            <div class="message">
+              <p style="font-size: 18px;
+                        font-weight: 500;
+                        color: #555;">
+                Welcome to the College of Management Sciences, where we are dedicated to shaping future leaders in
+                Management,Business and Computer/IT fields . Our goal is to provide quality education that blends
+                academic excellence with practical skils , innovation, and professional ethics. <br>
+                With experienced faculty, modern resources , and an industry-focused curriculum , we prepare students to
+                meet the challenges of todays competitive world with confidence and competence . I encourage every
+                student to make the most of learning and growth opportunities offered here and build a bright future.
+              </p>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- it is the part of college rules -->
+
+      <div class="custom-container">
+
+        <!-- Box 1 -->
+        <div class="custom-card boxx1">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2>College Uniform</h2>
+            </div>
+            <div class="card-back">
+              <h3>Summer Uniform</h3>
+              <p style="font-size: 18px;
+    font-weight: 500;
+    color: #555;">White Shalvar and Qameez with Black Shoes</p>
+              <h3>Winter Uniform</h3>
+              <p style="font-size: 18px;
+    font-weight: 500;
+    color: #555;">White Shalvar, Qameez, Black Shoes & Blue Jacket / Sweater / Coat.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="custom-card boxx2">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2 style="line-height: 29px;">College Uniform for BSCS Students</h2>
+            </div>
+            <div class="card-back">
+              <h3>Summer Uniform</h3>
+              <p style="font-size: 18px;
+    font-weight: 500;
+    color: #555;">White Shalvar and Qameez with Black Shoes</p>
+              <h3>Winter Uniform </h3>
+              <p style="font-size: 18px;
+    font-weight: 500;
+    color: #555;">White Shalvar, Qameez, Black Shoes & Blue Jacket / Sweater / Coat.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="custom-card boxx3">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2>College Timing</h2>
+            </div>
+            <div class="card-back">
+              <p> <span
+                  style="font-size: 22px; color: black;  border-bottom: 3px solid #333;  padding-bottom: 3px;">Classes
+                  Starts </span> <br><br>8:30 AM </p>
+
+              <p> <span style="font-size: 22px; color: black;  border-bottom: 3px solid #333;  padding-bottom: 3px;">
+                  Classes Ends</span> <br><br> 12:00 AM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="custom-card boxx4">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2>College Administration</h2>
+            </div>
+            <div class="card-back">
+              <p style="font-size: 18px;
+    font-weight: 500;
+    color: #555;">The College is functioning under the Control of Directorate General, Commerece Education & Management
+                Sciences, KPK Peshawar ( Higher Education Department) KPK </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- it is the part of leave and attendance -->
+
+      <div class="leave-attendance-container">
+        <h2 class="leave-attendance-heading">Leave and Attendance</h2>
+        <p class="leave-attendance-text">
+          ✅ 75% attendance is compulsory for a student to appear in the Annual / Semester Examination. A student who
+          remains abscent consecutively for six days in the classes will struck off the College roll. Re-admission on
+          payment of admission fee will be allowed only once in the academic year.An undertaking will also be submitted
+          by the student at the time of Re-admission. Leave application shall have to be signed by parents and duly
+          approved by the Principle.
+        </p>
+      </div>
+
+
+      <!-- it is the part of college important words -->
+      <div class="important-box">
+        <div class="box-heading">Address</div>
+        <div class="contact-line address">📍 North Circular Road, Near Imamia gate, Dera Ismail Khan</div>
+        <div class="contact-line email">✉️ Email : gcmsdikhan@gmail.com Web www.gcms.edu.pk</div>
+        <div class="contact-line twitter">🐦 Twitter : 40404 (Type Msg ) Follow @gcmsdik Send to 40404</div>
+        <div class="contact-line phone">📞 ph# : 0966-9280140 / 0966-856327</div>
+      </div>
+
+
+      <!--  its the part of footer -->
+
+      <footer class="site-footer">
+        <div class="footer-container">
+
+          <!-- Brand Logo and Description -->
+          <div class="footer-brand">
+            <img src="college logo.png" alt="Site Logo" class="footer-logo" />
+            <p class="footer-description">
+              Empowering students through quality education and nurturing their potential for a brighter future.
+            </p>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="footer-nav">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="academic.html">Academic</a>
+            <a href="course.html">Course Contents</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+
+
+          </div>
+
+          <!-- Copyright -->
+          <div class="footer-bottom">
+            <p>&copy; 2025 Your GCMS DIKHAN. All rights reserved.</p>
+          </div>
+
+        </div>
+      </footer>
+
+
+      <!-- javascript -->
+
+
+
+      <script src="script.js"></script>
+      <script src="slide.js"></script>
+      <script>
+        function toggleMenu() {
+          const menu = document.getElementById('fullscreenMenu');
+          menu.classList.toggle('show');
+        }
+
+        function toggleDropdown(event, dropdownId) {
+          event.preventDefault();
+          const dropdown = document.getElementById(dropdownId);
+          dropdown.classList.toggle('show');
+        }
+      </script>
+
+</body>
+
+</body>
+
+
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Content</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="college logo.png" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* page wrapper centers the grid area */
+    .page-content {
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* sidebar: the GRID container for cards (4 per row) */
+    .sidebar {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      /* 4 boxes per row */
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      /* centered column width */
+    }
+
+    /* each card */
+    .course-block {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      /* inner spacing — keeps header & body spaced */
+      padding-bottom: 16px;
+    }
+
+    /* header (keeps color bars) */
+    .course-header {
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 20px;
+      color: white;
+      cursor: default;
+    }
+
+    .bba .course-header {
+      background-color: #212942;
+    }
+
+    .cs .course-header {
+      background-color:  #212942;
+    }
+
+    .dba .course-header {
+      background-color: #212942;
+    }
+
+    .commerce .course-header {
+      background-color: #212942;
+    }
+
+    /* content inside card (semesters area) */
+    .semester-wrapper {
+      position: relative;
+      /* spacing between sections */
+      margin: 0 16px 8px 16px;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .semester {
+      padding: 14px 12px;
+      background-color: #f3f4f6;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      transition: background-color 0.18s ease;
+      user-select: none;
+      outline: none;
+      /* JS makes it focusable for keyboard toggles */
+    }
+
+    .semester:hover {
+      background-color: #e5e7eb;
+    }
+
+    .arrow {
+      font-size: 18px;
+      margin-right: 10px;
+      transition: transform 0.3s ease;
+      color: #374151;
+    }
+
+    /* arrow rotate on hover or when expanded */
+    .semester-wrapper:hover .arrow,
+    .semester-wrapper.open .arrow {
+      transform: rotate(90deg);
+    }
+
+    /* subject list: collapsed by default */
+    .subject-list {
+      background: #f9fafb;
+      margin: 0;
+      padding: 0 16px;
+      list-style: none;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.32s ease;
+    }
+
+    /* keep hover expansion (desktop) */
+    .semester-wrapper:hover .subject-list {
+      max-height: 500px;
+    }
+
+    /* allow JS toggling for click/keyboard */
+    .semester-wrapper.open .subject-list {
+      max-height: 2000px;
+    }
+
+    /* big enough */
+
+    .subject-list li {
+      padding: 10px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .subject-list a {
+      text-decoration: none;
+      font-size: 16px;
+      color: #1f2937;
+    }
+
+    .subject-list a:hover {
+      color: #2563eb;
+    }
+
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 1024px) {
+      .sidebar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      /* 2 per row */
+    }
+
+    @media (max-width: 600px) {
+      .page-content {
+        padding: 20px;
+      }
+
+      .sidebar {
+        grid-template-columns: 1fr;
+        /* 1 per row */
+        padding: 12px;
+      }
+
+      .semester {
+        padding: 12px;
+      }
+
+      .semester-wrapper {
+        margin: 0 12px 10px 12px;
+      }
+
+      .course-block {
+        padding-bottom: 12px;
+      }
+    }
+
+    /* notes box styles (kept intact from your CSS) */
+    .notes-box {
+      width: 80%;
+      margin: 30px auto;
+      padding: 25px;
+      background-color: #e0f2fe;
+      border-left: 6px solid #2563eb;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .notes-heading {
+      margin: 0 0 15px;
+      font-size: 22px;
+      color: #1e40af;
+      font-weight: bold;
+    }
+
+    .notes-list {
+      list-style-type: none;
+      padding-left: 0;
+      margin: 0;
+      color: #0f172a;
+      font-size: 16px;
+    }
+
+    .notes-list li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- navbar -->
+  <section>
+    <nav>
+      <div class="nav-container">
+        <div class="nav-logo">
+          <img src="college logo.png" alt="GCMS Logo" class="logo-icon" />
+          𝐆𝐂𝐌𝐒
+        </div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="academic.html">Academic</a>
+          <a href="notes/index.php">Course Contents</a>
+          <div class="dropdown">
+            <a href="#">Gallery ▾</a>
+            <div class="dropdown-content">
+              <a href="imggallery.html">Image Gallery</a>
+              <a href="videogallery.html">Video Gallery</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="#">More ▾</a>
+            <div class="dropdown-content">
+              <a href="faculty.html">Faculty</a>
+              <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+              <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+            </div>
+          </div>
+        <a href="notes/contact.php">Contact Us</a>
+        </div>
+        <div class="menu-icon" id="menuIcon">☰</div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academic.html">Academic</a>
+        <a href="course.html">Course Contents</a>
+
+        <!-- Mobile Dropdown 1 -->
+        <div class="mobile-dropdown-wrapper">
+          <div class="mobile-dropdown-btn">Gallery ▾</div>
+          <div class="mobile-dropdown-content">
+            <a href="imggallery.html">Image Gallery</a>
+            <a href="videogallery.html">Video Gallery</a>
+          </div>
+        </div>
+
+        <!-- Mobile Dropdown 2 -->
+        <div class="mobile-dropdown-wrapper">
+          <div class="mobile-dropdown-btn">More ▾</div>
+          <div class="mobile-dropdown-content">
+            <a href="faculty.html">Faculty</a>
+            <a href="http://mis.hed.gkp.pk" target="_blank">MIS</a>
+            <a href="https://admission.hed.gkp.pk/" target="_blank">Admission</a>
+          </div>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </nav>
+  </section>
+
+  <!-- scrolling -->
+  
+  <!-- note -->
+
+  <div class="notes-box">
+    <h2 class="notes-heading">📌 Notes Center</h2>
+    <ul class="notes-list">
+      <li>
+        📚 All semester-wise notes are available below in downloadable format.
+      </li>
+      <li>📝 Notes are regularly updated to help you in exam preparation.</li>
+      <li>
+        ✅ Click the PDF icon next to each subject to download instantly.
+      </li>
+    </ul>
+  </div>
+
+   <div class="page-content">
+    <!-- grid container -->
+    <div class="sidebar">
+
+      <!-- BBA -->
+      <div class="course-block bba">
+        <div class="course-header">📘 BBA</div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 1 </div>
+          <ul class="subject-list">
+            <li><span>Principles of Management</span> <a href="resume.pdf.pdf" download>📄</a></li>
+            <li><span>Financial Accounting</span> <a href="#" download>📄</a></li>
+            <li><span>Business Communication</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 2 </div>
+          <ul class="subject-list">
+            <li><span>Marketing Management</span> <a href="#" download>📄</a></li>
+            <li><span>Cost Accounting</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CS -->
+      <div class="course-block cs">
+        <div class="course-header">💻 CS</div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 1 </div>
+          <ul class="subject-list">
+            <li><span>Intro to Programming</span> <a href="#" download>📄</a></li>
+            <li><span>Discrete Mathematics</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 2 </div>
+          <ul class="subject-list">
+            <li><span>Data Structures</span> <a href="#" download>📄</a></li>
+            <li><span>Digital Logic</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- DBA -->
+      <div class="course-block dba">
+        <div class="course-header">🗄️ DBA</div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 1 </div>
+          <ul class="subject-list">
+            <li><span>Database Fundamentals</span> <a href="#" download>📄</a></li>
+            <li><span>SQL Programming</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 2 </div>
+          <ul class="subject-list">
+            <li><span>Advanced Databases</span> <a href="#" download>📄</a></li>
+            <li><span>Database Security</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bs Commerce -->
+      <div class="course-block commerce">
+        <div class="course-header">📊 Bs Commerce</div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 1 </div>
+          <ul class="subject-list">
+            <li><span>Micro Economics</span> <a href="#" download>📄</a></li>
+            <li><span>Business Law</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+
+        <div class="semester-wrapper">
+          <div class="semester" role="button"> <span class="arrow">›</span> 🎓 Semester 2 </div>
+          <ul class="subject-list">
+            <li><span>Macro Economics</span> <a href="#" download>📄</a></li>
+            <li><span>Banking & Finance</span> <a href="#" download>📄</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div> <!-- /.sidebar -->
+  </div> <!-- /.page-content -->
+
+ 
+
+
+  
+ 
+
+  <script>
+    function toggleSemester(el) {
+      el.classList.toggle("active");
+      const list = el.nextElementSibling;
+      const arrow = el.querySelector(".arrow");
+
+      if (list.style.maxHeight) {
+        list.style.maxHeight = null;
+        if (arrow) arrow.textContent = "›";
+      } else {
+        list.style.maxHeight = list.scrollHeight + "px";
+        if (arrow) arrow.textContent = "⌄";
+      }
+    }
+
+    function toggleMenu() {
+      const menu = document.getElementById("mobileMenu");
+      menu.classList.toggle("show");
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
